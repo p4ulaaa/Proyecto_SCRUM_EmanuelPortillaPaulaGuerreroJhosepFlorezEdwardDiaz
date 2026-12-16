@@ -150,7 +150,7 @@ La prioridad sale de la última respuesta de Don Hernán: lo primero es «regist
 
 **Imagen de evidencia segunda parte del sprint 1:**
 
-![Evidencia_otra_ mitad_Sprint1](evidencias/tablero_mitad_sprint1.png)
+![Evidencia otra mitad Sprint 1](evidencias/tablero_mitad_sprint1.png)
 
 **Imagen de evidencia del Daily Standup a nombre de Paula Guerrero:**
 
