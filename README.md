@@ -146,12 +146,12 @@ La prioridad sale de la última respuesta de Don Hernán: lo primero es «regist
 
 **Imagen de evidencia del sprint 1:**
 
-![Evidencia Sprint1](tablero_inicio_Sprint1.png)
+![Evidencia_Sprint1](tablero_inicio_Sprint1.png)
 
 **Imagen de evidencia segunda parte del sprint 1:**
 
-![Evidencia otra mitad Sprint 1](tablero_mitad_sprint2.png)
+![Evidencia_otra_ mitad_Sprint1](tablero_mitad_sprint1.png)
 
 **Imagen de evidencia del Daily Standup a nombre de Paula Guerrero:**
 
-![daily standup](daily_standup_PaulaGuerrero.png)
+![daily_standup](daily_standup_PaulaGuerrero.png)
