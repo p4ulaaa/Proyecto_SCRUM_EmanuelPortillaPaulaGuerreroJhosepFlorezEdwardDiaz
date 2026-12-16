@@ -16,6 +16,14 @@ Ejecuta el archivo 'main.py' con el icono superior derecha llamado "Run"
 
 **Nota:** Los datos se guardan automáticamente en el .json en la misma carpeta del proyecto para conservar la información al cerrar el programa.
 
+## Visión del proyecto
+
+**Para** Don Hernán, dueño del taller MotoRápido, su hija Laura (que atiende el mostrador) y los tres mecánicos, que hoy anotan todo en un cuaderno donde las hojas se mojan, se pierden o no se entiende la letra, **el sistema de gestión de órdenes de servicio de MotoRápido** es un programa de consola en Python que funciona sin internet y guarda la información en un archivo JSON para no perderla al cerrarse.
+
+Con él, Laura registra clientes, motos y órdenes; cada moto queda asignada a un mecánico, que actualiza su estado; y cualquier cliente puede saber si su moto ya está lista con solo dar la placa. Más adelante, Don Hernán también podrá ver los repuestos de cada orden, el historial de cada moto y cuánto se facturó en el día.
+
+**Objetivo:** dejar el cuaderno y que la pregunta «¿Ya está mi moto?» se responda en segundos buscando por placa.
+
 ## Sprint 1
 
 ### Sprint Planning
