@@ -24,6 +24,100 @@ Con él, Laura registra clientes, motos y órdenes; cada moto queda asignada a u
 
 **Objetivo:** dejar el cuaderno y que la pregunta «¿Ya está mi moto?» se responda en segundos buscando por placa.
 
+## Funcionalidades identificadas en la entrevista
+
+| # | Funcionalidad | Qué dijo Don Hernán |
+| :--- | :--- | :--- |
+| F1 | Registrar clientes (nombre, cédula y celular) | «Del cliente: nombre, cédula y celular.» |
+| F2 | Registrar motos (placa, marca, modelo y kilometraje de llegada) | «De la moto: placa, marca, modelo y el kilometraje con el que llega.» |
+| F3 | Validar la placa: formato colombiano `ABC12D` y sin repetirse | «Que no me dejen registrar dos veces la misma placa ni una placa mal escrita.» |
+| F4 | Abrir una orden de servicio y asignarla a uno de los tres mecánicos | «Tengo tres mecánicos. Cada moto se le asigna a uno.» |
+| F5 | Cambiar el estado de la moto: recibida, diagnóstico, reparación, lista y entregada | «Necesito saber en qué estado va cada moto.» |
+| F6 | Consultar el estado de una moto buscando por placa | «Laura debería poder buscar por la placa y decirle en qué estado está.» |
+| F7 | Registrar mano de obra y repuestos (cantidad y precio) y calcular el total de la orden | «A cada orden le pongo los repuestos […] y el sistema debería sacar el total.» |
+| F8 | Ver el historial de servicios de una moto | «Quiero ver todas las veces que ha venido y qué se le hizo.» |
+| F9 | Reporte del día: motos que entraron, entregadas y total facturado | «Cuántas motos entraron, cuántas se entregaron y cuánto se facturó.» |
+| F10 | Alerta de motos con más de tres días en el taller sin estar listas | «Qué motos llevan más de tres días en el taller sin estar listas.» |
+| F11 | Permisos por rol: Laura registra, los mecánicos cambian el estado de sus motos y solo Don Hernán ve la plata y los reportes | «Lo de la plata y los reportes solo lo veo yo.» |
+
+**Condiciones generales** (aplican a todas las historias): funcionar sin internet, no perder la información al cerrar el programa (archivo JSON) y mostrar mensajes claros, porque los mecánicos no saben mucho de computadores.
+
+## Product Backlog
+
+La prioridad sale de la última respuesta de Don Hernán: lo primero es «registrar al cliente con su moto, abrir la orden y saber en qué estado va buscando por placa»; «lo de los repuestos, el historial y los reportes puede esperar un poco».
+
+### Épicas
+
+| Épica | Nombre | Historias |
+| :--- | :--- | :--- |
+| E1 | Recepción de motos en el mostrador | HU-01, HU-02 |
+| E2 | Seguimiento del estado de las motos | HU-03, HU-04 |
+| E3 | Cobro de la orden | HU-05 |
+| E4 | Historial y reportes | HU-06, HU-07, HU-08 |
+
+### Historias de usuario
+
+| Prioridad | ID | Épica | Historia de usuario | Puntos |
+| :--- | :--- | :--- | :--- | :---: |
+| Alta | HU-01 | E1 | Como **Laura** quiero registrar al cliente con su moto para dejar de anotarlos en el cuaderno. | 5 |
+| Alta | HU-02 | E1 | Como **Laura** quiero abrir una orden de servicio y asignarla a un mecánico para que se sepa quién tiene cada moto. | 3 |
+| Alta | HU-03 | E2 | Como **mecánico** quiero cambiar el estado de las motos que tengo asignadas para que en el mostrador sepan cómo van. | 5 |
+| Alta | HU-04 | E2 | Como **Laura** quiero consultar por placa el estado de una moto para responderle al cliente que pregunta «¿Ya está mi moto?». | 3 |
+| Media | HU-05 | E3 | Como **Don Hernán** quiero registrar la mano de obra y los repuestos de cada orden para que el sistema calcule el total a cobrar. | 5 |
+| Media | HU-06 | E4 | Como **Don Hernán** quiero ver el historial de una moto por placa para saber qué se le ha hecho antes, como el último cambio de aceite. | 3 |
+| Baja | HU-07 | E4 | Como **Don Hernán** quiero ver un reporte del día para saber cuántas motos entraron, cuántas se entregaron y cuánto se facturó. | 5 |
+| Baja | HU-08 | E4 | Como **Don Hernán** quiero ver qué motos llevan más de tres días sin estar listas para revisar qué está demorado. | 3 |
+
+**Total:** 32 puntos.
+
+### Criterios de aceptación
+
+**HU-01 — Registrar cliente y moto (Alta, 5 pts)**
+- Pide del cliente nombre, cédula y celular, y de la moto placa, marca, modelo y kilometraje.
+- La placa debe tener el formato colombiano de tres letras, dos números y una letra (`ABC12D`). Si está mal escrita, muestra un mensaje claro con un ejemplo.
+- No deja registrar dos veces la misma placa y avisa que ya existe.
+- Si la cédula ya está registrada, usa los datos del cliente sin pedirlos otra vez.
+- Ningún dato obligatorio puede quedar vacío; cédula, celular y kilometraje solo aceptan números.
+- La información queda guardada en el archivo JSON y sigue ahí al cerrar y volver a abrir el programa, sin necesidad de internet.
+
+**HU-02 — Abrir orden de servicio (Alta, 3 pts)**
+- Solo se puede abrir una orden para una placa que ya esté registrada; si no existe, lo dice con un mensaje claro.
+- Se registra qué le pasa a la moto.
+- Se elige uno de los tres mecánicos del taller.
+- La orden queda en estado `recibida` con la fecha de ingreso.
+- La orden queda guardada en el archivo JSON.
+
+**HU-03 — Actualizar el estado (Alta, 5 pts)**
+- El mecánico solo ve y modifica las motos que tiene asignadas.
+- Solo se puede elegir uno de los estados `recibida`, `diagnóstico`, `reparación`, `lista` o `entregada`.
+- Al cambiar el estado aparece una confirmación clara, por ejemplo: «La moto ABC12D ahora está: lista».
+- El cambio queda guardado en el archivo JSON.
+
+**HU-04 — Consultar estado por placa (Alta, 3 pts)**
+- Al escribir la placa se ven la moto, el cliente, el estado actual y el mecánico asignado.
+- Si la placa está mal escrita, muestra un mensaje claro de formato.
+- Si la placa no está registrada, o la moto no tiene órdenes, lo dice con un mensaje claro.
+
+**HU-05 — Repuestos y total (Media, 5 pts)**
+- A una orden se le agrega la mano de obra y los repuestos con nombre, cantidad y precio.
+- El sistema calcula el total: mano de obra + (cantidad × precio de cada repuesto).
+- Cantidades y precios solo aceptan números mayores que cero.
+- Solo Don Hernán puede ver y registrar los valores.
+
+**HU-06 — Historial por placa (Media, 3 pts)**
+- Al buscar una placa se ven todas sus órdenes, de la más reciente a la más antigua, con fecha y lo que se le hizo.
+- Si la moto no tiene órdenes, lo dice con un mensaje claro.
+
+**HU-07 — Reporte del día (Baja, 5 pts)**
+- Muestra cuántas motos entraron y cuántas se entregaron en el día, y el total facturado.
+- Solo lo puede ver Don Hernán.
+- Si no hubo movimiento, muestra los valores en cero.
+
+**HU-08 — Motos demoradas (Baja, 3 pts)**
+- Lista las motos que llevan más de tres días desde su ingreso y no están en estado `lista` ni `entregada`.
+- Muestra la placa, el mecánico asignado y los días que lleva.
+- Solo lo puede ver Don Hernán.
+
 ## Sprint 1
 
 ### Sprint Planning
