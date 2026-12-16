@@ -1,5 +1,19 @@
 # Proyecto_SCRUM_EmanuelPortillaPaulaGuerreroJhosepFlorezEdwardDiaz
 
+## Integrantes y roles
+
+| Integrante | Rol | Responsabilidades |
+| :--- | :--- | :--- |
+| Edward Diaz | Product Owner | Mantiene y prioriza el Product Backlog; acepta o rechaza las historias en la Sprint Review |
+| Emanuel Portilla | Scrum Master | Facilita las ceremonias, registra los impedimentos y cuida el tablero |
+| Paula Guerrero | Equipo de desarrollo | Programa el guardado en JSON, el registro de clientes y motos y la consulta por placa |
+| Jhosep Florez | Equipo de desarrollo | Programa la apertura de órdenes y el cambio de estado |
+
+## Enlaces
+
+- Video de sustentación en YouTube:
+- Tablero Kanban en Trello: (https://trello.com/invite/b/6b21654b5e7c3e7ddc6d8734/ATTI7646e61778b85e547bcadf596591f22e986D0247/🏍️-motorapido-kanban-scrum)
+
 ## Cómo ejecutar el programa
 
 **Paso 1:**
@@ -144,6 +158,25 @@ La prioridad sale de la última respuesta de Don Hernán: lo primero es «regist
 | Pruebas y seguimiento | Ejecutar pruebas funcionales de las historias del Sprint 1 y verificar criterios de aceptación | [Edward Diaz] |
 | Ceremonias y evidencias | Documentar Sprint Planning, Daily Standups, Retrospectiva, métricas y subir capturas del tablero | [Emanuel Portilla - Scrum Master] |
 
+### Daily Standups
+
+| Fecha | Integrante | Qué hizo | Qué hará | Impedimentos |
+| :--- | :--- | :--- | :--- | :--- |
+| 15/12/2026 | Paula | Creó el repositorio y el tablero; programó guardado en JSON, registro de cliente y moto y consulta por placa | Subir el código y probarlo con el resto | Falta el menú principal |
+| 15/12/2026 | Edward | Escribió la visión y el Product Backlog; subió la validación de placa | Pruebas de las historias | Ninguno |
+| 15/12/2026 | Emanuel | Agregó la guía de ejecución al README | Hacer el menú principal | Ninguno |
+| 16/12/2026 | Paula | Subió las evidencias del tablero y del Daily | Probar el programa completo | Falta que Jhosep suba sus commits |
+| 16/12/2026 | Emanuel | Hizo el `main.py` con el menú | Documentar métricas y retrospectiva | Ninguno |
+
+![Daily Standup de Paula](evidencias/daily_standup_PaulaGuerrero.png)
+
+### Métricas del Sprint 1
+
+- Puntos comprometidos: 16
+- Puntos completados: 16
+- **Velocidad:** 16 puntos
+- **Tasa de terminado:** 16 / 16 = 100 %
+
 **Imagen de evidencia del sprint 1:**
 
 ![Evidencia Sprint1](evidencias/tablero_inicio_Sprint1.png)
@@ -152,6 +185,22 @@ La prioridad sale de la última respuesta de Don Hernán: lo primero es «regist
 
 ![Evidencia otra mitad Sprint 1](evidencias/tablero_mitad_sprint1.png)
 
+
+**Imagen de evidencia del Sprint1 terminado**
+![Tablero_finalizado](tablero_finalizado_sprint1.png)
+
 **Imagen de evidencia del Daily Standup a nombre de Paula Guerrero:**
 
 ![daily_standup](evidencias/daily_standup_PaulaGuerrero.png)
+
+**Imagen de evidencia del daily standup 2 a nombre de Emanuel Portilla**
+
+![alt text](daily_standup_PortillaEmanuel-2.png)
+
+**Imagen de evidencia del daily standup 3 a nombre de Jhosep Florez**
+
+![alt text](daily_standup_FlorezJhosep.png)
+
+**Imagen de evidencia del daily standup 3 a nombre de Edward Diaz**
+
+![alt text](daily_standup_EdwardDiaz.png)
