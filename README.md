@@ -11,7 +11,7 @@
 
 ## Enlaces
 
-- Video de sustentación en YouTube:
+- Video de sustentación en YouTube: https://youtu.be/twFBozqZmcs?si=4VCk-JmOl_ke9rwt
 - Tablero Kanban en Trello: (https://trello.com/invite/b/6b21654b5e7c3e7ddc6d8734/ATTI7646e61778b85e547bcadf596591f22e986D0247/🏍️-motorapido-kanban-scrum)
 
 ## Cómo ejecutar el programa
